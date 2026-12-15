@@ -26,7 +26,7 @@ The repair points discovery at the right directory and rejects empty suites. **Y
 
 ## Install
 
-Download the skill ZIP from [Releases](https://github.com/vandigient/agent-sdlc-skills/releases) or clone this repository. Copy the entire `agent-sdlc/` folder into your agent’s skills directory. Keep the references and templates together. In Codex use `.agents/skills/` for a project or `~/.agents/skills/` for your account, then invoke `$agent-sdlc`.
+Download the [skill ZIP](dist/agent-sdlc-v0.1.0.zip) or get the source from [Releases](https://github.com/vandigient/agent-sdlc-skills/releases) or clone this repository. Copy the entire `agent-sdlc/` folder into your agent’s skills directory. Keep the references and templates together. In Codex use `.agents/skills/` for a project or `~/.agents/skills/` for your account, then invoke `$agent-sdlc`.
 
 The skill provides instructions for an agent with access to your project. It runs no background service and grants no permissions. No NSP installation is required.
 
