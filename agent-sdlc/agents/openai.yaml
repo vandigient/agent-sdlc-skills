@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent SDLC"
+  short_description: "Assess, repair and verify coding agent workflows"
+  default_prompt: "Use $agent-sdlc to assess this project's readiness for a specific coding task and identify the first blocker."
